@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Hunter",
+  "version": "1.0",
+  "description": "Fetch LinkedIn profile details using Hunter.io API",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://api.hunter.io/*"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
